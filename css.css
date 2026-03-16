@@ -1,0 +1,142 @@
+html, body { margin: 0; padding: 0; }
+* { box-sizing: border-box; }
+
+#L1 div, #L2 div, #L3 div, #L4 div, #L5 div, #L6 div {
+	float: left;
+	width: 10%;
+	height: 150px;
+	transition: background-size 0.3s ease-in-out;
+	cursor: pointer;
+}
+.cover:hover {
+	background-size: 110% 110%;
+}
+
+#L1 #title { width: 40%; }
+
+.whatsapp { background-image: url("IMG/whatsapp.jpg"); }
+.dgsn { background-image: url("IMG/dgsn.jpg"); }
+.facebook { background-image: url("IMG/facebook.png"); }
+.rachid { background-image: url("IMG/rachid.gif");  background-size: 100% 100%; }
+.youtube { background-image: url("IMG/youtube.png"); }
+.Auto-Entrepreneur { background-image: url("IMG/Auto-Entrepreneur.jpg"); }
+.avito { background-image: url("IMG/avito.png"); }
+
+.CNSS { background-image: url("IMG/CNSS.png"); }
+.passe { background-image: url("IMG/passe.png"); }
+.CHUMARRAKECH { background-image: url("IMG/CHUMARRAKECH.png"); }
+.ofppt { background-image: url("IMG/ofppt.png"); }
+.tourisme { background-image: url("IMG/tourisme.png"); }
+.google { background-image: url("IMG/google.jpg"); }
+.gmail { background-image: url("IMG/gmail.png"); }
+.alsa { background-image: url("IMG/alsa.png"); }
+.vignette { background-image: url("IMG/vignette.png"); }
+.tawdifassassida { background-image: url("IMG/tawdifassassida.png"); }
+.anapec { background-image: url("IMG/anapec.png"); }
+
+.shahid { background-image: url("IMG/shahid.jpg"); }
+.elmohafada { background-image: url("IMG/elmohafada.png"); }
+.coolkora { background-image: url("IMG/jpg_to_pdf.jpg"); }
+.snrt { background-image: url("IMG/snrt.jpg"); }
+.myegy { background-image: url("IMG/myegy.jpg"); }
+.office365 { background-image: url("IMG/office365.jpg"); }
+.cadiayyad { background-image: url("IMG/cadiayyad.jpg"); }
+.Université { background-image: url("IMG/Université.jpg"); }
+.MAW3IDI { background-image: url("IMG/MAW3IDI.jpg"); }
+.Vision { background-image: url("IMG/Vision.jpg"); }
+
+.gr { background-image: url("IMG/gr.png"); }
+.kech24 { background-image: url("IMG/kech24.jpg"); }
+.hespress { background-image: url("IMG/hespress.jpg"); }
+.apostille { background-image: url("IMG/apostille.jpg"); }
+.candidaturebac{ background-image: url("IMG/candidaturebac.png"); }
+.minhaty { background-image: url("IMG/minhaty.png"); }
+.Resizer { background-image: url("IMG/Resizer.JPG"); }
+.Masar { background-image: url("IMG/Masar.jpg"); }
+.devdocs { background-image: url("IMG/devdocs.png"); }
+.almohtarif { background-image: url("IMG/almohtarif.jpg"); }
+
+.NARSA{ background-image: url("IMG/NARSA.jpg"); }
+.ribh { background-image: url("IMG/ribh.jpg"); }
+.foot { background-image: url("IMG/foot.bmp"); }
+.protectioncivile { background-image: url("IMG/protectioncivile.png"); }
+.fa { background-image: url("IMG/fa.jpg"); }
+.convertisseur{ background-image: url("IMG/convertisseur.jpg"); }
+.Jeux { background-image: url("IMG/Jeux.jpeg"); }
+.casierjudiciaire{ background-image: url("IMG/casierjudiciaire.jpg"); }
+.baouaba { background-image: url("IMG/baouaba.jpg"); }
+.Timbre { background-image: url("IMG/Timbre.jpg"); }
+.alwadifa { background-image: url("IMG/alwadifa.png"); }
+.Swisscoin { background-image: url("IMG/Swisscoin.png"); }
+.KORO { background-image: url("IMG/KORO.png"); }
+.FONT{ background-image: url("IMG/FONT.JPG"); }
+.ispitsc { background-image: url("IMG/ispitsc.jpg"); }
+.infraction { background-image: url("IMG/infraction.BMP"); }
+.Bac { background-image: url("IMG/Bac.jpg"); }
+.victorhugo{ background-image: url("IMG/victorhugo.jpeg"); }
+.tajnid { background-image: url("IMG/tajnid.png"); }
+.douane { background-image: url("IMG/douane.jpg"); }
+.mahakim { background-image: url("IMG/mahakim.jpg"); }
+.UniversitéCadiAyyad{ background-image: url("IMG/Université Cadi Ayyad.jpg"); }
+.Premisster{ background-image: url("IMG/Premisster.jpg"); }
+.candidatures{ background-image: url("IMG/candidatures.jpg"); }
+.E-Services-FSJES { background-image: url("IMG/E-Services-FSJES.JPG"); }
+.aititto { background-image: url("IMG/aititto.png"); }
+.cin { background-image: url("IMG/cin.jpg"); }
+.coolkora { background-image: url("IMG/coolkora.jpg"); }
+.ASD { background-image: url("IMG/ASD.PNG"); }
+.RSU { background-image: url("IMG/RSU.png"); }
+.AMO{ background-image: url("IMG/AMO.PNG"); }
+.TNS{ background-image: url("IMG/TNS.PNG"); }
+.ziara { background-image: url("IMG/ziara.PNG"); }
+.cimr { background-image: url("IMG/cimr.PNG"); }
+.CV { background-image: url("IMG/CV.PNG"); }
+.NaCVG { background-image: url("IMG/NaCVG.PNG"); }
+.epolice { background-image: url("IMG/epolice.PNG"); }
+.Rokhas{ background-image: url("IMG/Rokhas.PNG"); }
+.taawidaty { background-image: url("IMG/taawidaty.PNG"); }
+.yyyyy { background-image: url("IMG/yyyyy.PNG"); }
+
+
+
+
+
+.cover { background-size: 100% 100%; }
+
+
+@media only screen and ( max-width : 320px ){
+	#L1 div, #L2 div, #L3 div, #L4 div, #L5 div, #L6 div {
+		width: 33.3333%;
+		height: 90px;
+	}
+	
+	#L1 #title { width: 100%; }
+}
+
+@media only screen and ( min-width : 321px) and (max-width : 480px ){
+	#L1 div, #L2 div, #L3 div, #L4 div, #L5 div, #L6 div {
+		width: 33.3333%;
+		height: 140px;
+	}
+	
+	#L1 #title { width: 100%; }
+}
+
+@media only screen and ( min-width : 481px) and (max-width : 800px ){
+	#L1 div, #L2 div, #L3 div, #L4 div, #L5 div, #L6 div {
+		width: 33.3333%;
+		height: 210px;
+	}
+	
+	#L1 #title { width: 100%; }
+}
+
+@media only screen and ( min-width : 801px){
+	#L1 div, #L2 div, #L3 div, #L4 div, #L5 div, #L6 div {
+		width: 10%;
+		height: 150px;
+	}
+	
+	#L1 #title { width: 40%; }
+}
+
